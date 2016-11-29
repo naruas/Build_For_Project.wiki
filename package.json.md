@@ -1,6 +1,6 @@
 ### To update and save changes to your package.json file:
-* **npm-check-updates**
-* **ncu -u**
+> npm-check-updates
+> ncu -u
 
 
 ```javascript
