@@ -23,7 +23,7 @@
     "grunt-contrib-uglify": "^2.0.0",
     "grunt-contrib-watch": "^1.0.0",
     "grunt-css-selectors": "^1.2.0",
-    "grunt-sass": "^1.1.0",                     // UTF-8 정상출력 (grunt-contrib-sass : 정상출력 안됨)
+    "grunt-sass": "^1.1.0",   // UTF-8 정상출력 (grunt-contrib-sass : 정상출력 안됨)
     "grunt-spritesmith": "^6.3.0",
     "load-grunt-tasks": "^3.4.0",
     "sass-mediaqueries": "^1.6.1"
